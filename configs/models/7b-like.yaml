@@ -1,0 +1,9 @@
+# Llama-7B-like shape (MHA, gated MLP). Shapes only; no weights involved.
+name: 7b-like
+n_layers: 32
+d_model: 4096
+n_heads: 32
+n_kv_heads: 32
+d_ff: 11008
+vocab_size: 32000
+gated_mlp: true

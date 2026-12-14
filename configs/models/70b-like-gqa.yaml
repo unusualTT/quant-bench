@@ -1,0 +1,9 @@
+# 70B-class shape with grouped-query attention (8 KV heads).
+name: 70b-like-gqa
+n_layers: 80
+d_model: 8192
+n_heads: 64
+n_kv_heads: 8
+d_ff: 28672
+vocab_size: 32000
+gated_mlp: true

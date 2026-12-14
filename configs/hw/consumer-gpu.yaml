@@ -1,0 +1,8 @@
+# Illustrative spec-sheet-style numbers for a generic high-end consumer GPU.
+# Not a measurement and not a specific product.
+name: consumer-gpu
+source: illustrative
+mem_bandwidth_gbs: 1000
+peak_tflops: 160       # dense FP16 tensor throughput class
+mem_capacity_gb: 24
+notes: Generic ~1 TB/s GDDR, 24 GB consumer card.

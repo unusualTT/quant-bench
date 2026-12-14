@@ -1,0 +1,8 @@
+# Illustrative spec-sheet-style numbers for a generic HBM datacenter GPU.
+# Not a measurement and not a specific product.
+name: datacenter-gpu
+source: illustrative
+mem_bandwidth_gbs: 3000
+peak_tflops: 1000      # dense FP16/BF16 tensor throughput class
+mem_capacity_gb: 80
+notes: Generic ~3 TB/s HBM, ~1000 TFLOP/s-class accelerator.

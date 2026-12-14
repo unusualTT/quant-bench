@@ -1,0 +1,8 @@
+# Measured by `qbench probe-hw`; re-run on your machine.
+name: local-cpu
+source: measured
+mem_bandwidth_gbs: 15.7
+peak_tflops: 0.2386
+notes: 'Measured 2026-12-14T16:03:05+00:00 on Intel(R) Xeon(R) Processor @ 2.30GHz (4 vCPU). Bandwidth:
+  single-threaded NumPy copy/triad (copy 11.0 GB/s, triad 15.7 GB/s, 134 MB arrays). Compute: FP32 2048^3
+  matmul via scipy-openblas 0.3.34.106.0. Achieved, not theoretical peak.'

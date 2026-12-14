@@ -1,0 +1,12 @@
+# Tiny sweep for CI: seconds, not minutes.
+name: smoke
+model: {vocab_size: 64, d_model: 32, n_layers: 2, n_heads: 4, d_ff: 64, pos_encoding: learned}
+schemes: [fp32, int8, int4]
+batch_sizes: [1, 2]
+prompt_lens: [8]
+decode_tokens: 4
+warmup: 1
+repeats: 2
+group_size: 16
+quality: {num_sequences: 2, seq_len: 16, seed: 0}
+output_dir: results

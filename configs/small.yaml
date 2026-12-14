@@ -1,0 +1,19 @@
+# Default sweep used for the README results.
+name: small
+model:
+  vocab_size: 512
+  d_model: 256
+  n_layers: 4
+  n_heads: 8
+  d_ff: 1024
+  pos_encoding: rope
+  seed: 0
+schemes: [fp32, fp16, int8, fp8, int4]
+batch_sizes: [1, 8]
+prompt_lens: [64, 256]
+decode_tokens: 32
+warmup: 2
+repeats: 5
+group_size: 32
+quality: {num_sequences: 16, seq_len: 128, seed: 1234}
+output_dir: results
